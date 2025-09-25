@@ -1,7 +1,5 @@
 name: Performance for Push
-on:
-  push:
-    branches: [ master ]
+on: push
 
 permissions:
   # deployments permission to deploy GitHub pages website
@@ -12,7 +10,7 @@ permissions:
 jobs:
   benchmark:
     name: Performance regression check
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
